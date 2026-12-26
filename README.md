@@ -11,7 +11,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Estudante+de+Desenvolvimento+de+Sistemas;Aprendendo+%E2%80%A2+Praticando+%E2%80%A2+Construindo;Transformando+ideias+em+projetos." alt="Apresentação animada" />
 
 <a href="https://www.linkedin.com/in/isaac-oliveira-dev/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:isaacoliveirap@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="mailto:isaacoliveirapizo89@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <a href="https://github.com/isaacoliveira-dev"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
@@ -93,7 +93,7 @@ Estou aberto a conhecer oportunidades, trocar experiências e aprender com pesso
 <div align="center">
 
 <a href="https://www.linkedin.com/in/isaac-oliveira-dev/"><img src="https://img.shields.io/badge/LinkedIn-Isaac%20Oliveira-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Isaac Oliveira" /></a>
-<a href="mailto:isaacoliveirap@gmail.com"><img src="https://img.shields.io/badge/Email-Fale%20comigo-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail" /></a>
+<a href="mailto:isaacoliveirapizo89@gmail.com"><img src="https://img.shields.io/badge/Email-Fale%20comigo-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail" /></a>
 
 <br />
 
