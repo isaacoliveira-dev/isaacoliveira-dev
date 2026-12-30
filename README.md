@@ -83,8 +83,14 @@ Estou construindo minha trajetória na tecnologia com foco em aprender fundament
 </div>
 
 <div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=isaacoliveira-dev&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico dinâmico de atividade e contribuições no GitHub" />
+</div>
+
+<div align="center">
   <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=isaacoliveira-dev&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
 </div>
+
+> **Atualização automática:** o gráfico de atividade acompanha as contribuições registradas no GitHub, como commits elegíveis. A atualização pode levar alguns minutos e depende das regras de contabilização do GitHub. Criar um repositório, por si só, não garante o registro de uma contribuição.
 
 ## 🤝 Vamos conversar?
 
